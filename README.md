@@ -16,7 +16,7 @@
 
 <br />
 
-[**getsaar.com**](https://getsaar.com) &nbsp;·&nbsp; [**Docs**](https://getsaar.com/docs) &nbsp;·&nbsp; [**PyPI**](https://pypi.org/project/saar/) &nbsp;·&nbsp; [**Issues**](https://github.com/OpenCodeIntel/saar/issues) &nbsp;·&nbsp; [**OCI**](https://opencodeintel.com)
+[**getsaar.com**](https://getsaar.com) &nbsp;·&nbsp; [**Docs**](https://getsaar.com/docs) &nbsp;·&nbsp; [**PyPI**](https://pypi.org/project/saar/) &nbsp;·&nbsp; [**Issues**](https://github.com/OpenCodeIntel/saar/issues) &nbsp;·&nbsp; [**OCI**](https://github.com/OpenCodeIntel/opencodeintel)
 
 <br />
 
@@ -314,7 +314,7 @@ Exits `0` if AGENTS.md is fresh and complete. Exits `1` with a specific message 
 
 ## OCI: semantic search via MCP
 
-saar generates your AGENTS.md. [OpenCodeIntel (OCI)](https://opencodeintel.com) indexes your codebase for per-task context via MCP.
+saar generates your AGENTS.md. [OpenCodeIntel (OCI)](https://github.com/OpenCodeIntel/opencodeintel) indexes your codebase for per-task context via MCP.
 
 ```bash
 saar extract . --index
@@ -334,7 +334,7 @@ Returns:
 
 Instead of exploring 30k tokens of files, Claude gets the exact 3 files and 2 rules for the task.
 
-[opencodeintel.com](https://opencodeintel.com) · [MCP setup](https://opencodeintel.com/docs/mcp)
+[OpenCodeIntel on GitHub](https://github.com/OpenCodeIntel/opencodeintel) · [MCP setup](https://github.com/OpenCodeIntel/opencodeintel/blob/main/docs/mcp-setup.md)
 
 ---
 
@@ -493,7 +493,7 @@ The code is all here. The benchmarks are all here. Nothing hidden.
 - **Issues:** [github.com/OpenCodeIntel/saar/issues](https://github.com/OpenCodeIntel/saar/issues)
 - **Discussions:** [github.com/OpenCodeIntel/saar/discussions](https://github.com/OpenCodeIntel/saar/discussions)
 - **Website:** [getsaar.com](https://getsaar.com)
-- **OCI:** [opencodeintel.com](https://opencodeintel.com)
+- **OCI:** [github.com/OpenCodeIntel/opencodeintel](https://github.com/OpenCodeIntel/opencodeintel)
 
 ---
 
